@@ -1,0 +1,237 @@
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 60px; 
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    background-color: #f4f4f9;
+}
+
+
+.main-banner {
+
+    background-image: url('banner-pencil.jpg');
+    
+    
+    background-size: cover;    
+    background-position: center; 
+    background-repeat: no-repeat;
+    
+    min-height: 500px;         
+    display: flex;             
+    align-items: center;       
+    justify-content: center;    
+    color: white;              
+}
+
+
+.banner-content {
+    background-color: rgba(0, 0, 0, 0.4); 
+    padding: 30px 50px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.main-banner h1 {
+    font-size: 3em;
+    margin-top: 0;
+    margin-bottom: 0.5em;
+    font-weight: 800;
+}
+
+.main-banner p {
+    font-size: 1.2em;
+    font-weight: 400;
+    margin: 0;
+}
+
+.navbar {
+    background: #34495e;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 15px 0;
+}
+
+.navbar li {
+    margin: 0 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #3498db;
+}
+
+/* --- Content Sections --- */
+.viz-container {
+    padding: 80px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    max-height: 525px;
+    /* border-bottom: 1px solid #ddd; */
+}
+
+.viz-container-2 {
+    padding: 80px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    max-height: 150px;
+    /* border-bottom: 1px solid #ddd; */
+}
+
+.viz-container-3 {
+    padding: 80px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    max-height: 850px;
+    /* border-bottom: 1px solid #ddd; */
+}
+
+.viz-container-4 {
+    padding: 80px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    max-height: 850px;
+    /* border-bottom: 1px solid #ddd; */
+}
+
+.viz-container-5 {
+    padding: 80px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    max-height: 775px;
+    /* border-bottom: 1px solid #ddd; */
+}
+    .viz-container:last-of-type {
+    border-bottom: none;
+}
+
+
+.viz-container h2 {
+    color: #2c3e50;
+    border-left: 5px solid #3498db;
+    padding-left: 15px;
+    margin-bottom: 30px;
+    font-size: 40px;
+}
+
+.viz-container-2 h2 {
+    color: #2c3e50;
+    border-left: 5px solid #3498db;
+    padding-left: 15px;
+    margin-bottom: 30px;
+    font-size: 40px
+}
+
+.viz-container-3 h2 {
+    color: #2c3e50;
+    border-left: 5px solid #3498db;
+    padding-left: 15px;
+    margin-bottom: 30px;
+    font-size: 40px
+}
+
+.viz-container-4 h2 {
+    color: #2c3e50;
+    border-left: 5px solid #3498db;
+    padding-left: 15px;
+    margin-bottom: 30px;
+    font-size: 40px
+}
+
+.viz-container-5 h2 {
+    color: #2c3e50;
+    border-left: 5px solid #3498db;
+    padding-left: 15px;
+    margin-bottom: 30px;
+    font-size: 40px
+}
+
+.viz-container h3 {
+    color: #2c3e50;
+}
+
+.viz-container-2 h3 {
+    color: #2c3e50;
+}
+
+.viz-container-3 h3 {
+    color: #2c3e50;
+}
+
+
+.viz-container-4 h3 {
+    color: #2c3e50;
+}
+
+.viz-container-5 h3 {
+    color: #2c3e50;
+}
+.Goal{
+    color: #2c3e50;
+    font-size: 25px;
+}
+.viz-frame {
+    margin: 0;
+    padding: 10px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.responsive-viz {
+    max-width: 100%; 
+    height: auto;
+    display: block;
+    margin: 0 auto; 
+    
+    image-rendering: -webkit-optimize-contrast; 
+}
+
+.descriptions {
+    color: #34495e;
+    padding-bottom: 20px;
+    opacity: 0.7;
+    font-size: 20px;
+}
+
+.iframe-wrapper {
+    position: relative;
+    width: 100%;
+    /* You can adjust this height based on the shape of your plot */
+    height: 600px; 
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.embedded-viz {
+    width: 100%;
+    height: 100%;
+    border: none; 
+}
+
+.link {
+    color:#34495e;
+    font-size: larger;
+    opacity: 0.7;
+}
+

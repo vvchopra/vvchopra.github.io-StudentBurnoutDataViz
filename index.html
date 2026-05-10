@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Data Visualization Final Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    <header class = "main-banner">
+        <div class="banner-content"> 
+        <h1>Student Burnout Level Insights</h1>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="#intro">Goal</a></li>
+            <li><a href="#viz1">Burnout by Gender Bar Chart</a></li>
+            <li><a href="#viz2">Contour Plot</a></li>
+            <li><a href="#viz3">Scatter Plot</a></li>
+            <li><a href="#HeatMap">Feature Correlation Heat Map</a></li>
+            <li><a href="#Conclusion">Conclusion</a></li>
+        </ul>
+        </ul>
+    </nav>
+
+    <main>
+        <section id = "intro" class="viz-container-2">
+            <h2>Goal</h2>
+            <h3 class = "Goal">How do various demographic and lifestyle factors relate to student burnout level?</h3>
+            <p class = "descriptions">The data set we have chosen includes numerical information, 
+                such as hours spent studying, sleeping, and screen time, as well as categorical variables such as gender, academic year, 
+                stress and sleep levels. We will look at how these numerical and categorical features factor into student burnout level for college
+                students.</p>
+        </section>
+
+
+        <section id="viz1" class="viz-container">
+            <h2>Burnout Level by Gender per Grade</h2>
+            <figure class="viz-frame">
+                <img src="burnout_across_gender_grades.png" alt="Burnout by Gender per Grade" class="responsive-viz">
+            </figure>
+            <h3>Description</h3>
+            <p class = "descriptions">
+                A faceted bar chart is used to show the Burnout Levels by Genders across Academic Years. Each subplot is representative of an academic level, 
+                and the grouped bars compare the number of Male, Female, and Other identifying students across three levels of burnout. We can interpret the figures 
+                as burnout levels being evenly distributed across the three categories (High, Medium, Low) for all the academic years. The heights of the bars and counts above 
+                each one are also relatively similar, indicating an insignificant gender imbalance in reported burnout.
+            </p>
+            </div>
+        </section>
+
+        <section id="viz2" class="viz-container-3">
+            <h2>Surface Contour Analysis</h2>
+            <div class="iframe-wrapper">
+                <iframe src="contour.html" title="Contour Plot Visualization" class="embedded-viz"></iframe>
+                
+            </div>
+            <h3>Description</h3> 
+            <p class = 'descriptions'>
+                A plotly density contour map was used to show the correlation between Cumulative GPA and Attendance Percentage. Each animation frame corresponds to a different burnout level, 
+                from low to medium to high. More precisely, it is a Kernel Density Estimation Contour plot that is overlaid with a gradient heatmap. This is where the gradient bar to the right 
+                comes in: it indicates the estimated student density for how each cumulative GPA corresponds to an attendance percentage. The contour shapes and colors did not change drastically over 
+                the different burnout levels, which tells us that students of all categories are spread throughout the levels.
+            </p>   
+        </section>
+
+                <section id="viz3" class="viz-container-4">
+            <h2>Scatter Plot</h2>
+            <figure class="viz-frame">
+                <img src="PCA Scatter Plot.png" alt="PCA" class="responsive-viz">
+            </figure>
+            <h3>Description</h3>
+            <p class = "descriptions">
+        As an overall summary, a Principal Component Analysis (PCA) scatter plot was used 
+        to compress various features of the data set into two new axes, PC1 and PC2. Each dot represents one student, organized by color and their burnout level: blue (High), orange (Medium), and green (Low). 
+        We can conclude that the three different levels of burnout are not cleanly distinguished, and the self-reported information from students has an incredibly weak discriminative power for burnout. Therefore,
+        burnout would be difficult to speculate from these factors.
+            </p>
+            </div>
+        </section>
+
+        <section id="HeatMap" class="viz-container-5">
+            <h2>Feature Correlation</h2>
+            <figure class="viz-frame">
+                <img src="Correlation Between Variables for Burnout (2).png" alt="Correlation Between Features" class="responsive-viz">
+            </figure>
+            <h3>Description</h3>
+            <p class = "descriptions">
+                This visualization is a heat map that shows the correlation 
+                between the features in the data set. The features do not actually
+                correlate closely at all and the values for the key in the correlation
+                coefficient had to be scaled down to be between -0.01 and 0.01 so that color could
+                appear in the visualization. Through this visualization, it can be determined that no
+                two features strongly correlate positvely or negatively, and the burnout level is
+                reported from how the student feels personally, not directly related to any of the other 
+                features. 
+            </p>
+            </div>
+        </section>
+
+        <section id = "Conclusion" class = "viz-container">
+            <h2>Conclusion</h2>
+            <p class = "descriptions">
+                Through these visualizations, it can be concluded that 
+                there are no sure factors that determines burnout level 
+                in students. It can be said that since much of the collected 
+                data is very personal, such as mental health data, there is 
+                no way to scale what they mean to each individual person. In other words.
+                if one student is depressed and feels low burnout while another is not depressed
+                yet feels high burnout, the data visualizations allows no pattern for what causes burnout because
+                it is personal and different for every person. 
+
+            </p>
+                <a class = 'link' href="https://www.kaggle.com/datasets/sehaj1104/student-mental-health-and-burnout-dataset">Student Mental Health and Burnout Dataset</a>
+                <h3>Authors</h3>
+                <p class = "descriptions"> Ambika Elangovan and Vishav Chopra</p>
+            </div>
+        </section>
+    </main>
+
+</body>
+
+</html>

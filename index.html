@@ -20,7 +20,7 @@
             <li><a href="#intro">Goal</a></li>
             <li><a href="#viz1">Burnout by Gender Bar Chart</a></li>
             <li><a href="#viz2">Contour Plot</a></li>
-            <li><a href="#viz3">Scatter Plot</a></li>
+            <li><a href="#viz3">PCA Plot</a></li>
             <li><a href="#HeatMap">Feature Correlation Heat Map</a></li>
             <li><a href="#Conclusion">Conclusion</a></li>
         </ul>
@@ -61,7 +61,7 @@
             </div>
             <h3>Description</h3> 
             <p class = 'descriptions'>
-                A plotly density contour map was used to show the correlation between Cumulative GPA and Attendance Percentage. Each animation frame corresponds to a different burnout level, 
+                This plotly density contour map is used to show the correlation between Cumulative GPA and Attendance Percentage. Each animation frame corresponds to a different burnout level, 
                 from low to medium to high. More precisely, it is a Kernel Density Estimation Contour plot that is overlaid with a gradient heatmap. This is where the gradient bar to the right 
                 comes in: it indicates the estimated student density for how each cumulative GPA corresponds to an attendance percentage. The contour shapes and colors did not change drastically over 
                 the different burnout levels, which tells us that students of all categories are spread throughout the levels.
@@ -69,14 +69,14 @@
         </section>
 
                 <section id="viz3" class="viz-container-4">
-            <h2>Scatter Plot</h2>
+            <h2>PCA Plot</h2>
             <figure class="viz-frame">
                 <img src="PCA Scatter Plot.png" alt="PCA" class="responsive-viz">
             </figure>
             <h3>Description</h3>
             <p class = "descriptions">
         As an overall summary, a Principal Component Analysis (PCA) scatter plot was used 
-        to compress various features of the data set into two new axes, PC1 and PC2. Each dot represents one student, organized by color and their burnout level: blue (High), orange (Medium), and green (Low). 
+        to compress various features of the data set into two new axes, PC1 and PC2 (Principle Component 1 and 2). Each dot represents one student, organized by color and their burnout level: blue (High), orange (Medium), and green (Low). 
         We can conclude that the three different levels of burnout are not cleanly distinguished, and the self-reported information from students has an incredibly weak discriminative power for burnout. Therefore,
         burnout would be difficult to speculate from these factors.
             </p>
@@ -112,7 +112,8 @@
                 no way to scale what they mean to each individual person. In other words.
                 if one student is depressed and feels low burnout while another is not depressed
                 yet feels high burnout, the data visualizations allows no pattern for what causes burnout because
-                it is personal and different for every person. 
+                it is personal and different for every person. The big takeaway is that the data set isn't great for creating
+                visualizations to show the relationship between students habits and lifestyle and student burnout.
 
             </p>
                 <a class = 'link' href="https://www.kaggle.com/datasets/sehaj1104/student-mental-health-and-burnout-dataset">Student Mental Health and Burnout Dataset</a>
